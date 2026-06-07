@@ -1,0 +1,13 @@
+{
+  "date": "2026-06-07",
+  "tracks": [
+    {
+      "title": "Song 1",
+      "artist": "Artist A"
+    },
+    {
+      "title": "Song 2",
+      "artist": "Artist B"
+    }
+  ]
+}
